@@ -1,0 +1,3 @@
+SKU,Product Name,Category,Unit Price,Available Stock,Reorder Level,Status
+P001,laptop,Electronics,48000.0,5,5,Inactive
+P002,keyboard,Electronics,1500.0,5,5,Active
